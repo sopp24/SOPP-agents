@@ -181,13 +181,13 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
   .page-content{padding:22px 14px calc(28px + env(safe-area-inset-bottom))}
   .hero{gap:14px}
   .library-panel{padding:clamp(14px,3vw,22px)}
-  .app-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .app-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
   .app-search{min-height:50px}
   .library-toolbar{align-items:flex-start;gap:8px;flex-wrap:wrap}
 }
 @media(max-width:480px){
   .page-content{padding-inline:12px}
-  .app-grid{grid-template-columns:minmax(0,1fr);gap:11px}
+  .app-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
   .library-panel{border-radius:18px}
   .biometric-lock-card{width:calc(100% - 28px);padding:24px 18px}
 }
