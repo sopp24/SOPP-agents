@@ -41,7 +41,7 @@ Réponse attendue : `{"status":"ok","service":"sopp-agents-auth"}`.
 
 Ne raccorde pas encore le site tant que cette vérification ne fonctionne pas. ## Raccordement du site au Worker
 
-`biometric-lock.js` sait déjà dialoguer avec le Worker (champ « Code d'inscription », lien « Ajouter cet appareil », vérification de la signature côté serveur). Il reste en **mode local** tant que la constante `AUTH_URL` (en haut du fichier) est vide.
+Le mode local (code d'accès + `access.json`) fonctionne sans serveur ; le Worker ajoute une vérification côté serveur. `biometric-lock.js` sait déjà dialoguer avec le Worker (champ « Code d'inscription », lien « Ajouter cet appareil », vérification de la signature côté serveur). Il reste en **mode local** tant que la constante `AUTH_URL` (en haut du fichier) est vide.
 
 1. Déploie le Worker et vérifie `/health` (voir plus haut). Si le Worker avait déjà été déployé avec l'ancien schéma à une seule clé, exécute une fois `npx wrangler d1 execute sopp-agents-auth --remote --file=./migrations/0002_multi_device.sql`.
 2. Renseigne `AUTH_URL` dans `biometric-lock.js` avec l'adresse du Worker, puis déploie le hub.

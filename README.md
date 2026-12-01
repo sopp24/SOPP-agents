@@ -27,7 +27,7 @@ Pour l'intégrer dans une application, ajouter le lien portant la classe `.sopp-
 
 ## Verrouillage
 
-L'accès à la bibliothèque est protégé par Face ID, Touch ID ou Windows Hello ; les applications ActuSUP, DRESSOPP, G.E.N.I.S, PEPPER, RugbyXVNews et SOPP-Language ne s'ouvrent qu'à travers SOPP Agents. Détails, limites et mise en service du serveur d'authentification : [SECURITY.md](SECURITY.md) et [cloudflare-auth/README.md](cloudflare-auth/README.md).
+L'accès à la bibliothèque est protégé par un code d'accès (une fois par appareil) puis par Face ID, Touch ID ou Windows Hello ; les applications ActuSUP, DRESSOPP, G.E.N.I.S, PEPPER, RugbyXVNews et SOPP-Language ne s'ouvrent qu'à travers SOPP Agents. Détails, limites et mise en service du serveur d'authentification : [SECURITY.md](SECURITY.md) et [cloudflare-auth/README.md](cloudflare-auth/README.md).
 
 ## Développement
 

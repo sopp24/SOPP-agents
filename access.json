@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 1000000,
+    "salt": "GiIxCYuBF-D9cTbxd4GPVA"
+  },
+  "wrap": {
+    "name": "AES-GCM",
+    "iv": "_GCUH6IUtPGebIgR",
+    "data": "OAQ1eb_4ivNVUNGsQgsFfoxAz7aKPu4AvIKuVP5ny62CG6VA-mLG-uxe2CCbYQbuzaKMs1Nkqai1a5HxxaYjK_rF7bit6ehdLXquRFnSRU_e1d-O8BnZio4hkJTv8NZGeVKwhr2N6eyLTajJAyAYlmL-Vj_nAG-pshCz83_cihsyFHAfjnjEi-ep440Jt5dX8MNNVb2Mljk3BA"
+  },
+  "publicKey": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "1Zv6zzJ3HHhMoxX9s-xGGJM9uZH3CFZZVWWIXqZujvY",
+    "y": "btz8AMhUOqW4sCaK5e5ZZtgnKkGA658xgmoqKKKDJL0"
+  }
+}
