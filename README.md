@@ -4,7 +4,6 @@ Bibliothèque personnelle des applications web développées par Adam Soppelsa.
 
 ## Applications référencées
 
-- **ActuSUP** — veille des communicants, articles de médias francophones, recherche, filtres et baromètre des sujets.
 - **Cocon-S-mantique-Studcorp** — carte mentale éditoriale STUDCORP : blog, mots-clés, pages et articles.
 - **DRESSOPP** — assistant personnel de style : découverte de vêtements, apprentissage des préférences, garde-robe et tenues inspirées du tableau Pinterest `mode`.
 - **G.E.N.I.S** — assistant personnel web installable, conversation vocale et textuelle, mémoire locale et outils IA.
@@ -13,6 +12,7 @@ Bibliothèque personnelle des applications web développées par Adam Soppelsa.
 - **PEPPER** — compagnon de voyage autonome : hébergement, billets et trajets train / avion / voiture, marges d’arrivée, itinéraire, activités à cocher, météo et budget. [Application](https://sopp24.github.io/PEPPER/) · [Dépôt dédié](https://github.com/sopp24/PEPPER). PIMI est piloté depuis ChatGPT ; les données restent locales.
 - **RugbyXVNews** — média consacré au rugby français et international : actualités, centre de match, calendriers, classements, articles, galerie et podcasts. [Application](https://sopp24.github.io/RugbyXVNews/) · [Dépôt dédié](https://github.com/sopp24/RugbyXVNews).
 - **SOPP-Language** — interprète multilingue avec traduction orale, conversation, texte et documents.
+- **Veille hebdomadaire** — fiches de révision d’actualité, suivi des révisions et tests hebdomadaires avec score et classement, réalisée en collaboration avec Jathursan Mehavarnan (ft. J.MEHAVARNAN). [Application](https://jathursann.github.io/Veille-Actualite/) · [Dépôt](https://github.com/JathurSann/Veille-Actualite). Hébergée sur un autre compte GitHub : le bouton de retour vers SOPP Agents n’y est pas installé.
 
 La bibliothèque SOPP Agents référence neuf applications.
 
