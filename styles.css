@@ -208,7 +208,7 @@ html:not(.biometric-locked) .biometric-lock {
 .app-search{min-height:52px;font-size:16px}
 .results-heading,.library-toolbar{font-size:12px}
 .result-description,.result-hint,.results-hint{color:#b4b6bd;font-size:12px;line-height:1.55}
-.app-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.app-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .app-grid>*{min-width:0}
 .app-credit,.panel-footer,.page-footer{font-size:11px;color:#b1a39c}
 button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
