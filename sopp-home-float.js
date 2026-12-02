@@ -9,7 +9,7 @@
   const HUB_URL = "https://sopp24.github.io/SOPP-agents/";
   const LOGO_URL = "https://sopp24.github.io/SOPP-agents/assets/brand-mark.webp";
   const STORAGE_KEY = "sopp-agents-home-button-position-v1";
-  const HOLD_DURATION = 700;
+  const HOLD_DURATION = 500;
   const MOVE_THRESHOLD = 10;
   const EDGE_PADDING = 8;
 
@@ -30,8 +30,8 @@
   }
 
   button.href = HUB_URL;
-  button.title = "Retour à SOPP Agents · maintenir 0,7 s pour déplacer";
-  button.setAttribute("aria-label", "Retour à SOPP Agents. Maintenir 0,7 seconde pour déplacer le bouton.");
+  button.title = "Retour à SOPP Agents · maintenir 0,5 s pour déplacer";
+  button.setAttribute("aria-label", "Retour à SOPP Agents. Maintenir 0,5 seconde pour déplacer le bouton.");
   button.setAttribute("aria-hidden", "false");
   button.setAttribute("aria-grabbed", "false");
   button.removeAttribute("tabindex");
@@ -204,7 +204,7 @@
     const deltaY = event.clientY - pointerStartY;
 
     if (!holdActivated) {
-      // Un déplacement trop important avant 0,7 s annule le maintien, pas le clic.
+      // Un déplacement trop important avant 0,5 s annule le maintien, pas le clic.
       if (Math.hypot(deltaX, deltaY) > MOVE_THRESHOLD) {
         pressCancelled = true;
         window.clearTimeout(holdTimer);
