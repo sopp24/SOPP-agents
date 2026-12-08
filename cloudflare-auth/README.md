@@ -46,7 +46,7 @@ Le mode local (code d'accès + `access.json`) fonctionne sans serveur ; le Worke
 1. Déploie le Worker et vérifie `/health` (voir plus haut). Si le Worker avait déjà été déployé avec l'ancien schéma à une seule clé, exécute une fois `npx wrangler d1 execute sopp-agents-auth --remote --file=./migrations/0002_multi_device.sql`.
 2. Renseigne `AUTH_URL` dans `biometric-lock.js` avec l'adresse du Worker, puis déploie le hub.
 3. Sur chaque appareil : ouvre SOPP Agents, clique sur « Ajouter cet appareil », saisis `ENROLLMENT_SECRET`, puis crée la clé Face ID / Touch ID.
-4. Renseigne la même adresse dans la constante `AUTH_URL` de `sopp-gate.js` de chaque application verrouillée (DRESSOPP, G.E.N.I.S, PEPPER, RugbyXVNews, SOPP-Language) : elles vérifient alors le jeton auprès du Worker et refusent les jetons « locaux ».
+4. Renseigne la même adresse dans la constante `AUTH_URL` de `sopp-gate.js` de chaque application verrouillée (SLEEK, G.E.N.I.S, PEPPER, RugbyXVNews, SOPP-Language) : elles vérifient alors le jeton auprès du Worker et refusent les jetons « locaux ».
 
 Le secret d'inscription n'apparaît jamais dans le dépôt : il n'existe que dans les secrets Cloudflare et dans ta tête.
 

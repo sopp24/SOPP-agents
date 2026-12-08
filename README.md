@@ -5,7 +5,7 @@ Bibliothèque personnelle des applications web développées par Adam Soppelsa.
 ## Applications référencées
 
 - **Cocon-S-mantique-Studcorp** — carte mentale éditoriale STUDCORP : blog, mots-clés, pages et articles.
-- **DRESSOPP** — assistant personnel de style : découverte de vêtements, apprentissage des préférences, garde-robe et tenues inspirées du tableau Pinterest `mode`.
+- **SLEEK** — assistant personnel de style : découverte de vêtements, apprentissage des préférences, garde-robe et tenues inspirées du tableau Pinterest `mode`.
 - **G.E.N.I.S** — assistant personnel web installable, conversation vocale et textuelle, mémoire locale et outils IA.
 - **ITSoppSTUDCORP** — cartes mentales interactives EcoSTUD et MediSTUD autour de la mobilité étudiante.
 - **MEUST** — sonomètre acoustique web : mesure par microphone ou audio d’onglet, étalonnage indicatif et compagnon Deezer pour piloter le lecteur du navigateur. [Application](https://sopp24.github.io/SOPP-agents/sonometre/) · [Code source](https://github.com/sopp24/SOPP-agents/tree/main/sonometre).
@@ -29,7 +29,7 @@ Pour intégrer le bouton, charger simplement le script commun dans la page de l'
 
 ## Verrouillage
 
-L'accès à la bibliothèque est protégé par un code d'accès (une fois par appareil) puis par Face ID, Touch ID ou Windows Hello ; les applications DRESSOPP, G.E.N.I.S, MEUST, PEPPER, MOSQUITO, RugbyXVNews et SOPP-Language ne s'ouvrent qu'à travers SOPP Agents. Détails, limites et mise en service du serveur d'authentification : [SECURITY.md](SECURITY.md) et [cloudflare-auth/README.md](cloudflare-auth/README.md).
+L'accès à la bibliothèque est protégé par un code d'accès (une fois par appareil) puis par Face ID, Touch ID ou Windows Hello ; les applications SLEEK, G.E.N.I.S, MEUST, PEPPER, MOSQUITO, RugbyXVNews et SOPP-Language ne s'ouvrent qu'à travers SOPP Agents. Détails, limites et mise en service du serveur d'authentification : [SECURITY.md](SECURITY.md) et [cloudflare-auth/README.md](cloudflare-auth/README.md).
 
 ## Développement
 
