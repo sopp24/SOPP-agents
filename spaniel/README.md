@@ -41,7 +41,8 @@ Les temps de trajet calculés dépendent du réseau disponible, du profil choisi
 ## Sources de vérification des lieux et horaires
 
 - [Hôtel Léonard de Vinci – adresse, 22 rue des Trois Bornes](https://www.hotelleonarddevinci75011.com/)
-- [Cédric Grolet Opéra – 35 avenue de l’Opéra](https://cedric-grolet.com/opera/edito/notre-maison)
+- [Cédric Grolet Opéra – adresse officielle](https://cedric-grolet.com/opera/edito/notre-maison)
+- [Salon de thé Cédric Grolet – horaires et réservation obligatoire](https://support.cedric-grolet.com/hc/fr/articles/14613693022492-Heures-d-ouverture-des-Salons-de-Th%C3%A9-Cedric-Grolet)
 - [59 Rivoli – adresse et horaires](https://59rivoli.org/contact/)
 - [Moka – rue de Ponthieu, 44 rue de Ponthieu](https://specialtycoffee.paris/fr/shops/moka-rue-de-ponthieu)
 - [Samaritaine – adresse et horaires du magasin](https://www.samaritaine.com/)
