@@ -454,7 +454,7 @@
     renderHeading();
     renderTimeline();
     renderMap();
-    calculateRoute();
+    calculateRoute(state.location || null);
     fitMap();
   }
 
@@ -467,7 +467,7 @@
     renderHeading();
     renderTimeline();
     renderMap();
-    calculateRoute();
+    calculateRoute(state.location || null);
   }
 
   function toggleDone(id) {
@@ -478,7 +478,7 @@
     renderHeading();
     renderTimeline();
     renderMap();
-    calculateRoute();
+    calculateRoute(state.location || null);
     showToast(stop.done ? "Étape marquée comme visitée." : "Étape réintégrée au parcours.");
   }
 
@@ -573,7 +573,7 @@
     $("#travel-mode").value = value;
     $("#mobile-mode").value = value;
     saveState();
-    calculateRoute();
+    calculateRoute(state.location || null);
   }
 
   function bindEvents() {
