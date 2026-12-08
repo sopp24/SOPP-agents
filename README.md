@@ -10,7 +10,7 @@ Bibliothèque personnelle des applications web développées par Adam Soppelsa.
 - **ITSoppSTUDCORP** — cartes mentales interactives EcoSTUD et MediSTUD autour de la mobilité étudiante.
 - **MEUST** — sonomètre acoustique web : mesure par microphone ou audio d’onglet, étalonnage indicatif et compagnon Deezer pour piloter le lecteur du navigateur. [Application](https://sopp24.github.io/SOPP-agents/sonometre/) · [Code source](https://github.com/sopp24/SOPP-agents/tree/main/sonometre).
 - **PEPPER** — acolyte de voyage autonome : hébergement, billets et trajets train / avion / voiture, marges d’arrivée, itinéraire, activités à cocher, météo et budget. [Application](https://sopp24.github.io/PEPPER/) · [Dépôt dédié](https://github.com/sopp24/PEPPER). PIMI est piloté depuis ChatGPT ; les données restent locales.
-- **SPANIEL** — fidèle compagnon pour explorer Paris : itinéraires jour par jour, carte interactive, calendrier, arrêts personnalisables et recalcul GPS. [Application](https://sopp24.github.io/SPANIEL/) · [Dépôt dédié](https://github.com/sopp24/SPANIEL).
+- **MOSQUITO** — fidèle compagnon pour explorer Paris : itinéraires jour par jour, carte interactive, calendrier, arrêts personnalisables et recalcul GPS. [Application](https://sopp24.github.io/SPANIEL/) · [Dépôt dédié](https://github.com/sopp24/SPANIEL).
 - **RugbyXVNews** — média consacré au rugby français et international : actualités, centre de match, calendriers, classements, articles, galerie et podcasts. [Application](https://sopp24.github.io/RugbyXVNews/) · [Dépôt dédié](https://github.com/sopp24/RugbyXVNews).
 - **SOPP-Language** — interprète multilingue avec traduction orale, conversation, texte et documents.
 - **Veille hebdomadaire** — fiches de révision d’actualité, suivi des révisions et tests hebdomadaires avec score et classement, réalisée en collaboration avec Jathursan Mehavarnan (ft. J.MEHAVARNAN). [Application](https://jathursann.github.io/Veille-Actualite/) · [Dépôt](https://github.com/JathurSann/Veille-Actualite). Hébergée sur un autre compte GitHub : le bouton de retour vers SOPP Agents n’y est pas installé.
@@ -29,7 +29,7 @@ Pour intégrer le bouton, charger simplement le script commun dans la page de l'
 
 ## Verrouillage
 
-L'accès à la bibliothèque est protégé par un code d'accès (une fois par appareil) puis par Face ID, Touch ID ou Windows Hello ; les applications DRESSOPP, G.E.N.I.S, MEUST, PEPPER, SPANIEL, RugbyXVNews et SOPP-Language ne s'ouvrent qu'à travers SOPP Agents. Détails, limites et mise en service du serveur d'authentification : [SECURITY.md](SECURITY.md) et [cloudflare-auth/README.md](cloudflare-auth/README.md).
+L'accès à la bibliothèque est protégé par un code d'accès (une fois par appareil) puis par Face ID, Touch ID ou Windows Hello ; les applications DRESSOPP, G.E.N.I.S, MEUST, PEPPER, MOSQUITO, RugbyXVNews et SOPP-Language ne s'ouvrent qu'à travers SOPP Agents. Détails, limites et mise en service du serveur d'authentification : [SECURITY.md](SECURITY.md) et [cloudflare-auth/README.md](cloudflare-auth/README.md).
 
 ## Développement
 
