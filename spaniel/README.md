@@ -9,7 +9,7 @@ Compagnon de séjour centré sur le week-end parisien du **11 au 13 décembre 20
 - Calendrier quotidien vertical : horaire, lieu, note pratique, sélection sur la carte et état « visité ».
 - Sélection indépendante des arrêts à conserver sur le trajet.
 - Géolocalisation activée uniquement après action et autorisation dans le navigateur.
-- Détection d’un éloignement du parcours après plusieurs positions GPS suffisamment précises.
+- Détection d’un éloignement du parcours après plusieurs positions GPS suffisamment précises, uniquement le jour de l’étape sélectionnée.
 - Bouton de recalcul manuel depuis la position vers les prochaines étapes. Le recalcul conserve l’ordre du programme et les ruptures de transport (métro / bateau).
 - Mode automatique sombre / clair (selon les préférences de l’appareil), avec choix manuel.
 - Interface responsive et installable en PWA.
