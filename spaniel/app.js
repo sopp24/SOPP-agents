@@ -68,7 +68,7 @@
   const $$ = (selector, root) => Array.from((root || document).querySelectorAll(selector));
   const state = {
     dayIndex: 0, mode: "walk", theme: "auto", location: null, watchId: null,
-    offRoute: false, offCount: 0, zonesVisible: true, recalculating: false,
+    offRoute: false, offCount: 0, zonesVisible: true, recalculating: false, calcToken: 0,
     routeCoords: [], routeSegments: [], map: null, tiles: null, layers: null,
     markers: null, zones: null, routeLayer: null, userLayer: null, userMarker: null,
     lastLocationCenter: false
@@ -355,6 +355,7 @@
   }
 
   async function calculateRoute(originOverride) {
+    const calcId = ++state.calcToken;
     const d = day();
     const stops = d.stops.filter(s => s.selected && !s.done && Number.isFinite(s.lat) && Number.isFinite(s.lon));
     $("#route-status").textContent = "Calcul en cours…";
@@ -404,6 +405,7 @@
       }
       if (points.length < 2) continue;
       const route = await fetchRoute(points);
+      if (calcId !== state.calcToken) return;
       state.routeSegments.push(route);
       state.routeCoords.push(route.coords);
       totalDistance += route.distance;
