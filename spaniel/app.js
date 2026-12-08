@@ -58,7 +58,7 @@
         { id:"sun-trocadero", start:"16:30", end:"17:55", title:"Promenade vers le Trocadéro", place:"Jardins du Trocadéro · 75016", lat:48.8628, lon:2.2875, category:"Zone de balade", kind:"zone", radius:330, note:"Rejoindre l’esplanade, profiter du panorama et se placer avant le scintillement.", selected:true },
         { id:"sun-sparkle", start:"18:00", end:"18:05", title:"Scintillement de la Tour Eiffel", place:"Esplanade du Trocadéro · vue sur la Tour Eiffel", lat:48.8628, lon:2.2875, category:"Moment photo", note:"La Tour Eiffel scintille cinq minutes au début de chaque heure après la tombée de la nuit.", selected:true },
         { id:"sun-dinner", start:"18:15", end:"19:15", title:"Dîner dans le quartier", place:"Trocadéro / Passy · adresse à choisir", lat:48.8631, lon:2.2869, category:"Dîner", kind:"zone", radius:260, note:"Choisir un restaurant dans le secteur pour éviter un détour avant le retour à l’hôtel.", selected:true },
-        { id:"sun-hotel-bags", start:"19:15", end:"20:15", title:"Retour à l’hôtel & récupération des affaires", place:"Hôtel Léonard de Vinci · 22 rue des Trois Bornes", lat:48.8664, lon:2.3727, category:"Bagages", breakBefore:true, note:"Garder une marge pour le trajet et la récupération des bagages.", selected:true },
+        { id:"sun-hotel-bags", start:"19:15", end:"20:15", title:"Retour à l’hôtel & récupération des affaires", place:"Hôtel Léonard de Vinci · 22 rue des Trois Bornes", lat:48.8664, lon:2.3727, category:"Bagages", breakBefore:true, note:"Retour en métro ou taxi ; garder une marge pour le trajet et la récupération des bagages.", selected:true },
         { id:"sun-station", start:"20:45", end:"22:00", title:"Départ vers la gare puis départ de Paris", place:"Gare à compléter selon le billet", lat:null, lon:null, category:"Départ", note:"La gare n’est pas précisée dans le programme : compléter l’adresse avant le trajet.", selected:false }
       ]
     }
@@ -519,7 +519,10 @@
       state.lastLocationCenter = true;
     }
     const lines = state.routeCoords;
-    if (lines.length && state.routeSegments.some(seg => !seg.approx) && state.location.accuracy <= 150) {
+    const activeDay = day();
+    const todayIso = new Date().getFullYear() + "-" + String(new Date().getMonth()+1).padStart(2,"0") + "-" + String(new Date().getDate()).padStart(2,"0");
+    const trackingTripDay = activeDay.date === todayIso;
+    if (trackingTripDay && lines.length && state.routeSegments.some(seg => !seg.approx) && state.location.accuracy <= 150) {
       let nearest = Infinity;
       lines.forEach(line => { nearest = Math.min(nearest,distanceToLine(state.location,line)); });
       const tolerance = Math.max(85, Math.min(190,state.location.accuracy * 1.5));
