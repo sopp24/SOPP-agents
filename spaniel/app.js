@@ -13,11 +13,11 @@
         { id:"fri-lunch", start:"12:15", end:"13:15", title:"Déjeuner dans le quartier", place:"Île de la Cité · zone à choisir sur place", lat:48.8550, lon:2.3458, category:"Zone de pause", kind:"zone", radius:220, note:"Le restaurant n’est pas encore fixé : point cartographique indicatif.", selected:true },
         { id:"fri-rivoli", start:"13:15", end:"14:30", title:"Découverte du 59 Rivoli", place:"59 rue de Rivoli, 75001", lat:48.8602, lon:2.3477, category:"Culture", note:"Galerie d’art et ateliers d’artistes. Ouverture annoncée du mardi au dimanche, 13 h–20 h.", selected:true },
         { id:"fri-photobooth", start:"15:00", end:"15:15", title:"Photomaton vintage", place:"14 rue Portefoin, 75003", lat:48.8625, lon:2.3611, category:"Souvenir", note:"Cabine indiquée dans le programme initial ; vérifier sa présence sur place.", selected:true },
-        { id:"fri-marais", start:"15:15", end:"17:00", title:"Balade dans le Marais", place:"Rue des Francs-Bourgeois · Place des Vosges", lat:48.8581, lon:2.3617, category:"Zone de balade", kind:"zone", radius:430, note:"Flâner dans les boutiques, rejoindre la place des Vosges et profiter des ruelles du quartier.", selected:true },
-        { id:"fri-hotel-return", start:"17:00", end:"19:15", title:"Retour à l’hôtel & repos", place:"Hôtel Léonard de Vinci · 22 rue des Trois Bornes", lat:48.8664, lon:2.3727, category:"Pause", note:"Garder ce temps de récupération avant le spectacle.", selected:true },
+        { id:"fri-marais", start:"15:15", end:"16:45", title:"Balade dans le Marais", place:"Rue des Francs-Bourgeois · Place des Vosges", lat:48.8581, lon:2.3617, category:"Zone de balade", kind:"zone", radius:430, note:"Flâner dans les boutiques, rejoindre la place des Vosges et profiter des ruelles du quartier.", selected:true },
+        { id:"fri-hotel-return", start:"16:45", end:"19:15", title:"Retour à l’hôtel & repos", place:"Hôtel Léonard de Vinci · 22 rue des Trois Bornes", lat:48.8664, lon:2.3727, category:"Pause", note:"Garder ce temps de récupération avant le spectacle.", selected:true },
         { id:"fri-dinner", start:"19:30", end:"20:30", title:"Dîner avant le théâtre", place:"Quartier du Théâtre des Mathurins · 8e arrondissement", lat:48.8743, lon:2.3252, category:"Dîner", kind:"zone", radius:180, breakBefore:true, note:"Restaurant à choisir autour de la rue des Mathurins. Prévoir le trajet depuis l’hôtel.", selected:true },
         { id:"fri-theatre-arrival", start:"20:30", end:"21:00", title:"Arrivée au théâtre", place:"Théâtre des Mathurins · 36 rue des Mathurins, 75008", lat:48.8742, lon:2.3253, category:"Spectacle", note:"Garder une marge avant le début de la représentation.", selected:true },
-        { id:"fri-theatre", start:"21:00", end:"22:30", title:"Spectacle", place:"Théâtre des Mathurins, Paris 8e", lat:48.8742, lon:2.3253, category:"Spectacle", note:"Horaire de fin indicatif : se référer au billet.", selected:true }
+        { id:"fri-theatre", start:"21:00", end:"", title:"Spectacle", place:"Théâtre des Mathurins, Paris 8e", lat:48.8742, lon:2.3253, category:"Spectacle", note:"Horaire de fin indicatif : se référer au billet.", selected:true }
       ]
     },
     {
@@ -33,6 +33,7 @@
         { id:"sat-madeleine", start:"13:15", end:"14:00", title:"Découverte de la place de la Madeleine", place:"Place de la Madeleine, 75008", lat:48.8704, lon:2.3249, category:"Patrimoine", note:"Passage par l’église et les rues gourmandes du quartier.", selected:true },
         { id:"sat-champs", start:"14:00", end:"16:50", title:"Balade, boutiques et marché de Noël", place:"Champs-Élysées · Concorde · 8e arrondissement", lat:48.8660, lon:2.3208, category:"Zone de balade", kind:"zone", radius:720, note:"Zone indicative pour les illuminations et les boutiques. Le point exact du marché peut varier selon l’édition.", selected:true },
         { id:"sat-drink", start:"17:00", end:"18:00", title:"Verre avec les amis", place:"Rue de Ponthieu / Franklin Roosevelt, 75008", lat:48.8721, lon:2.3073, category:"Pause", kind:"zone", radius:230, note:"Secteur pratique pour rejoindre ensuite le centre en métro.", selected:true },
+        { id:"sat-transfer", start:"18:00", end:"18:30", title:"Transfert en métro vers le centre", place:"Depuis la rue de Ponthieu · arrivée secteur Pont-Neuf", lat:null, lon:null, category:"Métro", breakBefore:true, note:"Le parcours piéton de Noël commence à la Samaritaine. Le trajet en métro n’est pas tracé sur la carte.", selected:false },
         { id:"sat-samaritaine", start:"18:30", end:"19:00", title:"Illuminations de la Samaritaine", place:"9 rue de la Monnaie, 75001", lat:48.8578, lon:2.3420, category:"Noël", breakBefore:true, note:"Première étape du parcours du soir. Vitrines et façade ; fermeture annoncée à 20 h le samedi.", selected:true },
         { id:"sat-louvre", start:"19:00", end:"19:15", title:"Passage par le Louvre", place:"Cour Napoléon · rue de Rivoli, 75001", lat:48.8606, lon:2.3376, category:"Patrimoine", note:"Passage extérieur et photos en direction de la place Vendôme.", selected:true },
         { id:"sat-vendome", start:"19:15", end:"19:35", title:"Place Vendôme illuminée", place:"Place Vendôme, 75001", lat:48.8674, lon:2.3294, category:"Noël", note:"Pause photo autour de la place décorée.", selected:true },
@@ -54,7 +55,7 @@
         { id:"sun-port", start:"14:15", end:"15:15", title:"Trajet vers l’embarcadère", place:"Port de la Conférence · pont de l’Alma, 75008", lat:48.8633, lon:2.3018, category:"Embarcadère", note:"Arriver en avance pour retrouver le bon bateau et l’accès à l’embarcadère.", selected:true },
         { id:"sun-cruise", start:"15:30", end:"16:30", title:"Croisière en bateau-mouche", place:"Départ et retour au Port de la Conférence", lat:48.8633, lon:2.3018, category:"Croisière", note:"Durée d’environ une heure selon la rotation réservée. Le tracé sur la Seine n’est pas simulé sur la carte.", selected:true },
         { id:"sun-trocadero", start:"16:30", end:"17:55", title:"Promenade vers le Trocadéro", place:"Jardins du Trocadéro · 75016", lat:48.8628, lon:2.2875, category:"Zone de balade", kind:"zone", radius:330, note:"Rejoindre l’esplanade, profiter du panorama et se placer avant le scintillement.", selected:true },
-        { id:"sun-sparkle", start:"18:00", end:"18:10", title:"Scintillement de la Tour Eiffel", place:"Esplanade du Trocadéro · vue sur la Tour Eiffel", lat:48.8628, lon:2.2875, category:"Moment photo", note:"La Tour Eiffel scintille cinq minutes au début de chaque heure après la tombée de la nuit.", selected:true },
+        { id:"sun-sparkle", start:"18:00", end:"18:05", title:"Scintillement de la Tour Eiffel", place:"Esplanade du Trocadéro · vue sur la Tour Eiffel", lat:48.8628, lon:2.2875, category:"Moment photo", note:"La Tour Eiffel scintille cinq minutes au début de chaque heure après la tombée de la nuit.", selected:true },
         { id:"sun-dinner", start:"18:15", end:"19:15", title:"Dîner dans le quartier", place:"Trocadéro / Passy · adresse à choisir", lat:48.8631, lon:2.2869, category:"Dîner", kind:"zone", radius:260, note:"Choisir un restaurant dans le secteur pour éviter un détour avant le retour à l’hôtel.", selected:true },
         { id:"sun-hotel-bags", start:"19:15", end:"20:15", title:"Retour à l’hôtel & récupération des affaires", place:"Hôtel Léonard de Vinci · 22 rue des Trois Bornes", lat:48.8664, lon:2.3727, category:"Bagages", breakBefore:true, note:"Garder une marge pour le trajet et la récupération des bagages.", selected:true },
         { id:"sun-station", start:"20:45", end:"22:00", title:"Départ vers la gare puis départ de Paris", place:"Gare à compléter selon le billet", lat:null, lon:null, category:"Départ", note:"La gare n’est pas précisée dans le programme : compléter l’adresse avant le trajet.", selected:false }
@@ -256,7 +257,9 @@
 
   async function fetchRoute(points) {
     const base = ROUTERS[state.mode];
-    const coords = points.map(p => Number(p.lon).toFixed(6) + "," + Number(p.lat).toFixed(6)).join(";");
+    const compact = points.filter((p,i) => i === 0 || haversine(points[i-1],p) > 18);
+    if (compact.length < 2) return { coords:points.map(p => [p.lat,p.lon]), distance:0, duration:0, approx:true };
+    const coords = compact.map(p => Number(p.lon).toFixed(6) + "," + Number(p.lat).toFixed(6)).join(";");
     const url = base + coords + "?overview=full&geometries=geojson&steps=false&alternatives=false";
     try {
       const response = await fetch(url, { signal: AbortSignal.timeout ? AbortSignal.timeout(11000) : undefined });
@@ -268,9 +271,9 @@
       return { coords:line, distance:Number(route.distance)||0, duration:Number(route.duration)||0, approx:false };
     } catch (error) {
       let distance = 0;
-      for (let i=1;i<points.length;i++) distance += haversine(points[i-1],points[i]) * 1.28;
+      for (let i=1;i<compact.length;i++) distance += haversine(compact[i-1],compact[i]) * 1.28;
       const speed = state.mode === "walk" ? 1.25 : state.mode === "bike" ? 4.2 : 8.5;
-      const line = points.map(p => [p.lat,p.lon]);
+      const line = compact.map(p => [p.lat,p.lon]);
       return { coords:line, distance:distance, duration:distance/speed, approx:true };
     }
   }
@@ -490,7 +493,7 @@
       state.lastLocationCenter = true;
     }
     const lines = state.routeCoords;
-    if (lines.length && state.location.accuracy <= 150) {
+    if (lines.length && state.routeSegments.some(seg => !seg.approx) && state.location.accuracy <= 150) {
       let nearest = Infinity;
       lines.forEach(line => { nearest = Math.min(nearest,distanceToLine(state.location,line)); });
       const tolerance = Math.max(85, Math.min(190,state.location.accuracy * 1.5));
