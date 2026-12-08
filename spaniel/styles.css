@@ -132,6 +132,7 @@ select{appearance:none;min-height:40px;width:100%;border-radius:11px;border:1px 
 .route-toggle input{position:absolute;opacity:0;pointer-events:none}
 .route-toggle:has(input:checked){background:color-mix(in srgb,var(--event-color) 24%,transparent);border-color:var(--event-color);color:var(--event-color)}
 .route-toggle:has(input:checked):after{content:"✓"}
+.route-toggle:has(input:disabled){opacity:.22;cursor:not-allowed}
 .done-toggle.is-done{background:var(--accent);color:#07201c;border-color:var(--accent)}
 .event-tag{display:inline-flex;align-items:center;gap:4px;width:max-content;padding:3px 7px;border-radius:999px;background:rgba(255,255,255,.045);color:var(--muted);font-size:8px;margin-top:2px}
 .calendar-footer{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:11px 2px 0;color:var(--muted);font-size:9px}
