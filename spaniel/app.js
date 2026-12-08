@@ -184,7 +184,7 @@
       const a = parseMinutes(s.start), b = parseMinutes(s.end);
       return sum + (a != null && b != null ? Math.max(0, b - a) : 0);
     }, 0);
-    $("#calendar-summary").innerHTML = "<span>" + active + " arrêts sélectionnés · " + zones + " zones de balade</span><span>" + formatDuration(durations) + " au programme</span>";
+    $("#calendar-summary").innerHTML = "<span>" + active + " arrêts sélectionnés · " + zones + " zones de balade</span><span>" + formatDuration(durations * 60) + " au programme</span>";
     $("#calendar-total").textContent = total + " étapes";
     $("#timeline").innerHTML = d.stops.map((s, index) => {
       const colour = s.color || d.color;
