@@ -21,7 +21,7 @@ Compagnon de séjour centré sur le week-end parisien du **11 au 13 décembre 20
 Hôtel Léonard de Vinci → Le Départ Saint-Michel → Notre-Dame → déjeuner dans le secteur de l’Île de la Cité → 59 Rivoli → photomaton, 14 rue Portefoin → Marais (Francs-Bourgeois / place des Vosges) → hôtel → dîner et Théâtre des Mathurins.
 
 ### Samedi 12 décembre
-Hôtel → Cédric Grolet Opéra → secteur Opéra → place de la Madeleine → Champs-Élysées / zone du marché de Noël → verre rue de Ponthieu. À partir de 18 h : transfert vers la Samaritaine, Louvre, place Vendôme, rue de la Paix, Opéra Garnier, Galeries Lafayette et Printemps Haussmann.
+Hôtel → Cédric Grolet Opéra → secteur Opéra → place de la Madeleine → marché de Noël des Champs-Élysées → verre rue de Ponthieu. À partir de 18 h : transfert vers la Samaritaine, Louvre, place Vendôme, rue de la Paix, Opéra Garnier, Printemps et Galeries Lafayette. Le marché des Champs-Élysées est annoncé du 22 novembre 2026 au 4 janvier 2027 ; la Magie de Noël des Tuileries est également annoncée du 14 novembre 2026 au 3 janvier 2027, à proximité de la Concorde.
 
 ### Dimanche 13 décembre
 Hôtel → brunch Moka Ponthieu → temps libre dans le secteur Ponthieu / Champs-Élysées → Port de la Conférence → croisière → Trocadéro et scintillement de la Tour Eiffel à 18 h → dîner → hôtel et gare.
@@ -47,7 +47,9 @@ Les temps de trajet calculés dépendent du réseau disponible, du profil choisi
 - [Samaritaine – adresse et horaires du magasin](https://www.samaritaine.com/)
 - [Galeries Lafayette – 40 boulevard Haussmann](https://haussmann.galerieslafayette.com/)
 - [Printemps Haussmann – 64 boulevard Haussmann](https://www.printemps.com/)
-- [Théâtre des Mathurins – adresse](https://www.theatredesmathurins.com/)
+- [Théâtre des Mathurins – informations pratiques et adresse](https://www.theatredesmathurins.com/infos-pratiques/)
+- [Ville de Paris – Marché de Noël des Champs-Élysées et marchés de Noël 2026](https://www.paris.fr/evenements/marches-de-noel-2026-le-calendrier-complet-126813)
+- [Ville de Paris – Magie de Noël des Tuileries 2026](https://www.paris.fr/evenements/edition-2026-de-la-magie-de-noel-des-tuileries-127134)
 
 Les adresses des principaux points ont été recoupées avec les sites des établissements ou des fiches de lieux. Les coordonnées affichées dans la première version sont des repères cartographiques indicatifs ; le GPS et le moteur de routage affinent le chemin sur le réseau disponible.
 
