@@ -47,7 +47,7 @@ Les temps de trajet calculés dépendent du réseau disponible, du profil choisi
 - [Moka – rue de Ponthieu, 44 rue de Ponthieu](https://specialtycoffee.paris/fr/shops/moka-rue-de-ponthieu)
 - [Samaritaine – adresse et horaires officiels (samedi : 10 h–20 h)](https://www.samaritaine.com/fr/planifiez-votre-visite/)
 - [Galeries Lafayette Haussmann – horaires du 12 décembre 2026 (10 h–20 h 30)](https://haussmann.galerieslafayette.com/en/plan-my-visit)
-- [Printemps Haussmann – adresse et horaires (samedi : 10 h–20 h 30)](https://www.printemps.com/fr/fr/printemps-paris-haussmann)
+- [Printemps Haussmann – adresse et horaires (samedi : 10 h–20 h 30)](https://www.printemps.com/fr/fr/magasins)
 - [Théâtre des Mathurins – informations pratiques et adresse](https://www.theatredesmathurins.com/infos-pratiques/)
 - [Ville de Paris – Marché de Noël des Champs-Élysées et marchés de Noël 2026](https://www.paris.fr/evenements/marches-de-noel-2026-le-calendrier-complet-126813)
 - [Ville de Paris – Magie de Noël des Tuileries 2026](https://www.paris.fr/evenements/edition-2026-de-la-magie-de-noel-des-tuileries-127134)
