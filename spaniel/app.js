@@ -371,16 +371,34 @@
       return;
     }
     const segments = getSegments(stops);
+    const nowDate = new Date();
+    const todayIso = nowDate.getFullYear() + "-" + String(nowDate.getMonth()+1).padStart(2,"0") + "-" + String(nowDate.getDate()).padStart(2,"0");
+    const isToday = !!originOverride && d.date === todayIso;
+    const nowMin = nowDate.getHours() * 60 + nowDate.getMinutes();
+    let targetSegmentIndex = 0;
+    let applyOrigin = !!originOverride;
+    if (isToday) {
+      const candidate = segments.findIndex(seg => seg.some(s => {
+        const finish = parseMinutes(s.end || s.start);
+        return finish == null || finish >= nowMin;
+      }));
+      targetSegmentIndex = candidate < 0 ? segments.length : candidate;
+      if (targetSegmentIndex < segments.length) {
+        const starts = segments[targetSegmentIndex].map(s => parseMinutes(s.start)).filter(v => v != null);
+        const segmentStart = starts.length ? Math.min.apply(null,starts) : null;
+        const beginsAfterTransfer = !!segments[targetSegmentIndex][0].breakBefore && segmentStart != null && nowMin < segmentStart;
+        if (beginsAfterTransfer) applyOrigin = false;
+      }
+    }
     let totalDistance = 0, totalDuration = 0, approximate = false;
     for (let i=0;i<segments.length;i++) {
+      if (isToday && i < targetSegmentIndex) continue;
       let part = segments[i];
       let points = part.map(s => ({ lat:s.lat, lon:s.lon }));
-      if (originOverride && i === 0) {
-        const dNow = new Date();
-        const nowMin = dNow.getHours() * 60 + dNow.getMinutes();
-        const activeDate = d.date === dNow.getFullYear() + "-" + String(dNow.getMonth()+1).padStart(2,"0") + "-" + String(dNow.getDate()).padStart(2,"0");
-        const future = activeDate ? part.filter(s => parseMinutes(s.end || s.start) == null || parseMinutes(s.end || s.start) >= nowMin) : part;
-        part = future.length ? future : part;
+      if (originOverride && applyOrigin && i === targetSegmentIndex) {
+        const future = part.filter(s => parseMinutes(s.end || s.start) == null || parseMinutes(s.end || s.start) >= nowMin);
+        if (!future.length) continue;
+        part = future;
         points = [{ lat:originOverride.lat, lon:originOverride.lon }].concat(part.map(s => ({lat:s.lat,lon:s.lon})));
         if (points.length > 1 && haversine(points[0],points[1]) < 22) points.splice(1,1);
       }
@@ -397,6 +415,12 @@
     const flattened = state.routeCoords.reduce((all, coords) => all.concat(coords), []);
     const bounds = flattened.length ? flattened.map(c => [c[0],c[1]]) : stops.map(s => [s.lat,s.lon]);
     if (bounds.length && state.map && !originOverride) state.map.fitBounds(L.latLngBounds(bounds).pad(.16), { maxZoom:15 });
+    if (!state.routeSegments.length && originOverride && isToday) {
+      $("#route-distance").textContent = "Aucune étape à venir";
+      $("#route-duration").textContent = "Tous les arrêts sélectionnés sont déjà passés ou terminés.";
+      $("#route-status").textContent = "Journée terminée";
+      return;
+    }
     $("#route-distance").textContent = formatDistance(totalDistance) + " de trajet";
     $("#route-duration").textContent = formatDuration(totalDuration) + (approximate ? " · estimation indicative" : " · réseau " + modeLabel(state.mode));
     $("#route-status").textContent = approximate ? "Tracé approximatif" : "Parcours calculé";
