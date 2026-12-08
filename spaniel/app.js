@@ -520,15 +520,25 @@
       state.map.setView([state.location.lat,state.location.lon],15);
       state.lastLocationCenter = true;
     }
-    const lines = state.routeCoords;
     const activeDay = day();
+    const lines = state.routeSegments.filter(seg => !seg.approx).map(seg => seg.coords);
     const todayIso = new Date().getFullYear() + "-" + String(new Date().getMonth()+1).padStart(2,"0") + "-" + String(new Date().getDate()).padStart(2,"0");
     const trackingTripDay = activeDay.date === todayIso;
-    if (trackingTripDay && lines.length && state.routeSegments.some(seg => !seg.approx) && state.location.accuracy <= 150) {
+    if (trackingTripDay && lines.length && state.location.accuracy <= 150) {
       let nearest = Infinity;
       lines.forEach(line => { nearest = Math.min(nearest,distanceToLine(state.location,line)); });
       const tolerance = Math.max(85, Math.min(190,state.location.accuracy * 1.5));
-      if (nearest > tolerance) state.offCount += 1; else state.offCount = 0;
+      const insidePlannedZone = activeDay.stops.some(s => s.selected && !s.done && s.kind === "zone" &&
+        Number.isFinite(s.lat) && Number.isFinite(s.lon) && haversine(state.location,s) <= (s.radius || 200));
+      const outsideRoute = !insidePlannedZone && nearest > tolerance;
+      if (outsideRoute) state.offCount += 1;
+      else {
+        state.offCount = 0;
+        if (state.offRoute) {
+          state.offRoute = false;
+          $("#offroute-banner").hidden = true;
+        }
+      }
       if (state.offCount >= 2 && !state.offRoute) {
         state.offRoute = true;
         $("#offroute-banner").hidden = false;
