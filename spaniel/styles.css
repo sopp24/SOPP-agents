@@ -87,6 +87,8 @@ select{appearance:none;min-height:40px;width:100%;border-radius:11px;border:1px 
 .small-button{width:35px;min-height:35px;padding:0;font-size:18px}
 .map-canvas{width:100%;height:clamp(400px,58vh,720px);border-radius:16px;overflow:hidden;background:#162330;border:1px solid var(--line);isolation:isolate}
 .leaflet-container{font-family:var(--font);background:#121b25}
+.map-fallback{height:100%;display:grid;place-items:center;padding:24px;text-align:center;color:#d4dde5;font-size:12px;line-height:1.6}
+.event-card.is-focused{outline:2px solid var(--event-color);outline-offset:2px}
 .leaflet-control-attribution{font-size:9px!important;opacity:.82}
 .leaflet-control-zoom a{background:var(--panel-solid)!important;color:var(--ink)!important;border-color:var(--line)!important}
 .map-legend{display:flex;flex-wrap:wrap;gap:12px;padding:11px 3px 5px;color:var(--muted);font-size:10px}
