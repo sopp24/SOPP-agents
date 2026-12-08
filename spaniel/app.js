@@ -31,16 +31,16 @@
         { id:"sat-opera-walk", start:"11:30", end:"12:15", title:"Balade dans le quartier Opéra", place:"Opéra Garnier · place de l’Opéra, 75009", lat:48.8718, lon:2.3316, category:"Zone de balade", kind:"zone", radius:220, note:"Profiter des façades et des rues autour de l’Opéra.", selected:true },
         { id:"sat-lunch", start:"12:15", end:"13:15", title:"Déjeuner", place:"Quartier Opéra · adresse à choisir", lat:48.8702, lon:2.3331, category:"Déjeuner", kind:"zone", radius:180, note:"Point central indicatif, le restaurant n’est pas précisé.", selected:true },
         { id:"sat-madeleine", start:"13:15", end:"14:00", title:"Découverte de la place de la Madeleine", place:"Place de la Madeleine, 75008", lat:48.8704, lon:2.3249, category:"Patrimoine", note:"Passage par l’église et les rues gourmandes du quartier.", selected:true },
-        { id:"sat-champs", start:"14:00", end:"16:50", title:"Balade, boutiques et marché de Noël", place:"Champs-Élysées · Concorde · 8e arrondissement", lat:48.8660, lon:2.3208, category:"Zone de balade", kind:"zone", radius:720, note:"Zone indicative pour les illuminations et les boutiques. Le point exact du marché peut varier selon l’édition.", selected:true },
+        { id:"sat-champs", start:"14:00", end:"16:50", title:"Balade, boutiques et marché de Noël", place:"Avenue des Champs-Élysées, 75008", lat:48.8702, lon:2.3064, category:"Zone de balade", kind:"zone", radius:720, note:"Le marché de Noël des Champs-Élysées est annoncé du 22 novembre 2026 au 4 janvier 2027 sur l’avenue. Le village des Tuileries est aussi ouvert à proximité de la Concorde.", selected:true },
         { id:"sat-drink", start:"17:00", end:"18:00", title:"Verre avec les amis", place:"Rue de Ponthieu / Franklin Roosevelt, 75008", lat:48.8721, lon:2.3073, category:"Pause", kind:"zone", radius:230, note:"Secteur pratique pour rejoindre ensuite le centre en métro.", selected:true },
         { id:"sat-transfer", start:"18:00", end:"18:30", title:"Transfert en métro vers le centre", place:"Depuis la rue de Ponthieu · arrivée secteur Pont-Neuf", lat:null, lon:null, category:"Métro", breakBefore:true, note:"Le parcours piéton de Noël commence à la Samaritaine. Le trajet en métro n’est pas tracé sur la carte.", selected:false },
         { id:"sat-samaritaine", start:"18:30", end:"19:00", title:"Illuminations de la Samaritaine", place:"9 rue de la Monnaie, 75001", lat:48.8578, lon:2.3420, category:"Noël", breakBefore:true, note:"Première étape du parcours du soir. Vitrines et façade ; fermeture annoncée à 20 h le samedi.", selected:true },
-        { id:"sat-louvre", start:"19:00", end:"19:15", title:"Passage par le Louvre", place:"Cour Napoléon · rue de Rivoli, 75001", lat:48.8606, lon:2.3376, category:"Patrimoine", note:"Passage extérieur et photos en direction de la place Vendôme.", selected:true },
-        { id:"sat-vendome", start:"19:15", end:"19:35", title:"Place Vendôme illuminée", place:"Place Vendôme, 75001", lat:48.8674, lon:2.3294, category:"Noël", note:"Pause photo autour de la place décorée.", selected:true },
-        { id:"sat-rue-paix", start:"19:35", end:"19:45", title:"Rue de la Paix", place:"Rue de la Paix, 75002", lat:48.8692, lon:2.3311, category:"Noël", note:"Liaison piétonne vers l’Opéra et les grands magasins.", selected:true },
-        { id:"sat-opera-evening", start:"19:45", end:"20:00", title:"Façade de l’Opéra Garnier", place:"Place de l’Opéra, 75009", lat:48.8718, lon:2.3316, category:"Noël", note:"Arrêt photo avant de rejoindre le boulevard Haussmann.", selected:true },
-        { id:"sat-galeries", start:"20:00", end:"20:20", title:"Galeries Lafayette Haussmann", place:"40 boulevard Haussmann, 75009", lat:48.8739, lon:2.3328, category:"Vitrines & illuminations", note:"Coupole, grand sapin et vitrines. Fermeture annoncée à 20 h 30 le samedi : visite intérieure courte.", selected:true },
-        { id:"sat-printemps", start:"20:20", end:"20:35", title:"Printemps Haussmann", place:"64 boulevard Haussmann, 75009", lat:48.8737, lon:2.3277, category:"Vitrines & illuminations", note:"Dernier arrêt devant les vitrines et la façade. Les horaires peuvent différer selon les espaces.", selected:true },
+        { id:"sat-louvre", start:"19:00", end:"19:10", title:"Passage par le Louvre", place:"Cour Napoléon · rue de Rivoli, 75001", lat:48.8606, lon:2.3376, category:"Patrimoine", note:"Passage extérieur et photos en direction de la place Vendôme.", selected:true },
+        { id:"sat-vendome", start:"19:10", end:"19:25", title:"Place Vendôme illuminée", place:"Place Vendôme, 75001", lat:48.8674, lon:2.3294, category:"Noël", note:"Pause photo autour de la place décorée.", selected:true },
+        { id:"sat-rue-paix", start:"19:25", end:"19:35", title:"Rue de la Paix", place:"Rue de la Paix, 75002", lat:48.8692, lon:2.3311, category:"Noël", note:"Liaison piétonne vers l’Opéra et les grands magasins.", selected:true },
+        { id:"sat-opera-evening", start:"19:35", end:"19:45", title:"Façade de l’Opéra Garnier", place:"Place de l’Opéra, 75009", lat:48.8718, lon:2.3316, category:"Noël", note:"Arrêt photo avant de rejoindre le boulevard Haussmann.", selected:true },
+        { id:"sat-galeries", start:"20:05", end:"20:30", title:"Galeries Lafayette Haussmann", place:"40 boulevard Haussmann, 75009", lat:48.8739, lon:2.3328, category:"Vitrines & illuminations", note:"Coupole, grand sapin et vitrines. Fermeture annoncée à 20 h 30 le samedi : visite intérieure courte.", selected:true },
+        { id:"sat-printemps", start:"19:45", end:"20:05", title:"Printemps Haussmann", place:"64 boulevard Haussmann, 75009", lat:48.8737, lon:2.3277, category:"Vitrines & illuminations", note:"Dernier arrêt devant les vitrines et la façade. Les horaires peuvent différer selon les espaces.", selected:true },
         { id:"sat-dinner", start:"20:45", end:"22:00", title:"Dîner libre", place:"Quartier Haussmann / Opéra · selon l’envie", lat:48.8717, lon:2.3295, category:"Dîner", kind:"zone", radius:260, note:"Créneau souple après les illuminations.", selected:false }
       ]
     },
@@ -191,6 +191,7 @@
       const done = !!s.done;
       const time = s.start ? '<strong>' + escapeHtml(s.start) + '</strong><small>' + escapeHtml(s.end || "") + '</small>' : '<strong>—</strong>';
       const kind = s.category || "Étape";
+      const hasGeo = Number.isFinite(s.lat) && Number.isFinite(s.lon);
       return '<article class="event-block" id="event-' + escapeHtml(s.id) + '" style="--event-color:' + colour + '">' +
         '<div class="event-time">' + time + '<i aria-hidden="true"></i></div>' +
         '<div class="event-card' + (!selected ? ' is-excluded' : '') + (done ? ' is-done' : '') + '" data-focus="' + escapeHtml(s.id) + '">' +
@@ -201,7 +202,7 @@
             (s.breakBefore ? '<span class="event-tag">↗ Transfert séparé du parcours piéton</span>' : '') +
           '</div>' +
           '<div class="event-toggles">' +
-            '<label class="route-toggle" title="Inclure cet arrêt dans le trajet"><input type="checkbox" data-select="' + escapeHtml(s.id) + '" ' + (selected ? "checked" : "") + ' aria-label="Inclure ' + escapeHtml(s.title) + ' dans le trajet"><span></span></label>' +
+            '<label class="route-toggle" title="Inclure cet arrêt dans le trajet"><input type="checkbox" data-select="' + escapeHtml(s.id) + '" ' + (selected ? "checked" : "") + (hasGeo ? "" : " disabled") + ' aria-label="Inclure ' + escapeHtml(s.title) + ' dans le trajet"><span></span></label>' +
             '<button class="done-toggle' + (done ? ' is-done' : '') + '" type="button" data-done="' + escapeHtml(s.id) + '" title="' + (done ? "Marquer comme non visité" : "Marquer comme visité") + '" aria-label="' + (done ? "Marquer comme non visité" : "Marquer comme visité") + '">' + (done ? "✓" : "○") + '</button>' +
           '</div>' +
         '</div></article>';
@@ -516,7 +517,17 @@
       return;
     }
     if (state.watchId != null) {
-      showToast("Le GPS est déjà actif.");
+      navigator.geolocation.clearWatch(state.watchId);
+      state.watchId = null;
+      state.location = null;
+      state.lastLocationCenter = false;
+      state.offRoute = false;
+      state.offCount = 0;
+      state.userLayer && state.userLayer.clearLayers();
+      $("#gps-indicator").classList.remove("is-on");
+      $("#gps-indicator").querySelector("span").textContent = "Localisation inactive";
+      $("#offroute-banner").hidden = true;
+      showToast("Suivi GPS désactivé.");
       return;
     }
     $("#gps-indicator").querySelector("span").textContent = "Demande d’autorisation…";
