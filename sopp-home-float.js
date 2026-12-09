@@ -40,15 +40,21 @@
   button.style.setProperty("pointer-events", "auto", "important");
 
   // Une apparence commune, indépendante des styles propres à chaque application.
+  // Une application peut seulement choisir l'ancrage par défaut du bouton, sans
+  // toucher à son apparence, en définissant ces variables CSS sur :root :
+  //   --sopp-home-anchor-top / -right / -bottom / -left   (ordinateur)
+  //   --sopp-home-anchor-bottom-mobile                    (≤ 760 px)
+  // Sans elles, le bouton reste en bas à droite. Une position choisie par
+  // l'utilisateur (appui maintenu puis glisser) reste toujours prioritaire.
   const style = document.createElement("style");
   style.textContent = `
     .sopp-home-float {
       position: fixed !important;
       z-index: 99999 !important;
-      right: max(14px, env(safe-area-inset-right)) !important;
-      bottom: max(14px, env(safe-area-inset-bottom)) !important;
-      left: auto !important;
-      top: auto !important;
+      top: var(--sopp-home-anchor-top, auto) !important;
+      right: var(--sopp-home-anchor-right, max(14px, env(safe-area-inset-right))) !important;
+      bottom: var(--sopp-home-anchor-bottom, max(14px, env(safe-area-inset-bottom))) !important;
+      left: var(--sopp-home-anchor-left, auto) !important;
       width: 56px !important;
       height: 56px !important;
       display: grid !important;
@@ -105,7 +111,7 @@
     @media (max-width: 760px) {
       /* Laisse la place aux barres de navigation inférieures des applications. */
       .sopp-home-float:not(.is-positioned) {
-        bottom: calc(86px + env(safe-area-inset-bottom)) !important;
+        bottom: var(--sopp-home-anchor-bottom-mobile, calc(86px + env(safe-area-inset-bottom))) !important;
       }
     }
     @media (max-width: 420px) {
