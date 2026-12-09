@@ -6,7 +6,7 @@
 - **Première ouverture sur un appareil :** il faut saisir le code d'accès (20 caractères, `XXXX-XXXX-XXXX-XXXX-XXXX`). Il sert à déchiffrer, sur cet appareil, une clé de signature qui y est ensuite conservée sous une forme **non exportable** (IndexedDB). Le code n'est plus demandé sur cet appareil. Sans ce code, personne ne peut activer le verrou biométrique ni obtenir de jeton.
 - Une fois déverrouillé (code + biométrie), le hub fabrique un **jeton signé** (ECDSA P-256, valable 8 h) et ouvre l'application avec ce jeton dans le **fragment d'URL** (`#sopp-access=…`, jamais envoyé au serveur). Chaque application verrouillée (`sopp-gate.js`) vérifie la signature avec la **clé publique** du propriétaire, efface le jeton de l'adresse, puis se déverrouille. Sans jeton valide, elle affiche un écran « Ouvrir SOPP Agents ». Un jeton ne peut pas être fabriqué sans la clé de signature.
 - L'accès expire après 30 minutes d'inactivité et au plus tard à l'échéance du jeton.
-- Applications verrouillées : DRESSOPP, G.E.N.I.S, MEUST (incluse dans ce dépôt), PEPPER, RugbyXVNews, SOPP-Language. Cocon Sémantique, ITSoppSTUDCORP et « Veille hebdomadaire » (hébergée sur un autre compte GitHub) ne sont pas verrouillées.
+- Applications verrouillées : SLEEK, G.E.N.I.S, MEUST (incluse dans ce dépôt), PEPPER, RugbyXVNews, SOPP-Language. Cocon Sémantique, ITSoppSTUDCORP et « Veille hebdomadaire » (hébergée sur un autre compte GitHub) ne sont pas verrouillées.
 
 ## Le secret : rien d'exploitable n'est dans le dépôt
 
